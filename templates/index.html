@@ -1,0 +1,52 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Registration Page</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+    <script src="{% static 'first.js' %}" defer></script>
+</head>
+<body>
+    <div class="container">
+        <div class="heading">
+            <h1>Employee Registration</h1>
+        </div>
+        <div class="fields"> 
+            <div class="firstname">
+                <label for="firstname">First Name:</label>
+                <input type="text" id="firstname" name="firstname" required>
+            </div>
+            <div class="lastname">
+                <label for="lastname">Last Name:</label>
+                <input type="text" id="lastname" name="lastname" required>
+            </div>
+            <div class="email">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="password">
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            <div class="contact">
+                <label for="contact">Contact:</label>
+                <input type="tel" pattern="[0-9]{10}" id="contact" name="contact" required>
+            </div>
+            <div class="dateofjoining">
+                <label for="dateofjoining">Date of Joining:</label>
+                <input type="date" id="dateofjoining" name="dateofjoining" required>
+            </div>
+            <div class="solve">
+                <div id="submit">
+                    <button type="button" id="submitButton">Submit</button> 
+                </div>
+                <div id="signin">
+                    <button type="button" id="signinButton">Sign In?</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
